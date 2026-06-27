@@ -29,9 +29,11 @@ jobs:
 
       - name: Install dependencies
         run: npm install
+        working-directory: themes/clouds
 
       - name: Build CSS
         run: npm run build
+        working-directory: themes/clouds
 
       - name: Build Hugo
         run: hugo --minify
