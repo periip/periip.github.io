@@ -1,0 +1,3 @@
+[submodule "themes/clouds"]
+	path = themes/clouds
+	url = https://github.com/periip/hugo-clouds-theme.git
