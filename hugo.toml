@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://periip.github.io/'
 locale = 'en-us'
 title = 'Perry Personal Website'
 theme = 'clouds'
